@@ -1,0 +1,14 @@
+{
+  "name": "design-decision-audit",
+  "version": "0.1.0",
+  "description": "Audit a codebase for the design decisions and building blocks it uses, find gaps where a decision should have been made but wasn't, and judge whether a better choice exists for each decision found.",
+  "type": "module",
+  "license": "MIT",
+  "main": "lib/index.js",
+  "exports": { ".": "./lib/index.js", "./package.json": "./package.json" },
+  "files": ["lib", "skills", "plugin.json", ".claude-plugin/plugin.json", "cordis.patch.yml", "README.md"],
+  "engines": { "dsh": ">=0.1.0-rc.6" },
+  "repository": { "type": "git", "url": "git+https://github.com/akshayDev17/my-skills-package.git", "directory": "packages/design-decision-audit" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "keywords": ["codebase", "audit", "architecture", "design-review", "tool-extraction", "gap-analysis"]
+}

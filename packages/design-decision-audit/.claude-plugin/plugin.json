@@ -1,0 +1,10 @@
+{
+  "name": "design-decision-audit",
+  "version": "0.1.0",
+  "description": "Audit a codebase for the design decisions and building blocks it uses, find gaps, and judge better choices.",
+  "author": { "name": "Akshay Prabhakant" },
+  "license": "MIT",
+  "homepage": "https://github.com/akshayDev17/my-skills-package",
+  "repository": "https://github.com/akshayDev17/my-skills-package",
+  "keywords": ["codebase", "audit", "architecture", "design-review", "gap-analysis"]
+}

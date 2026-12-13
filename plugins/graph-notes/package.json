@@ -1,0 +1,46 @@
+{
+  "name": "graph-notes",
+  "version": "0.5.0",
+  "description": "Read and edit your graph-notes graphs (knowledge graphs kept as Obsidian canvases) as notes and links, through a bundled local MCP server that signs in with cloudflared.",
+  "type": "module",
+  "license": "MIT",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "skills",
+    "server",
+    "plugin.json",
+    ".claude-plugin/plugin.json",
+    ".mcp.json",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": ">=0.1.0-rc.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akshayDev17/my-skills-package.git",
+    "directory": "plugins/graph-notes"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "graph-notes",
+    "knowledge-graph",
+    "obsidian",
+    "canvas",
+    "mcp"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/dsh-skill-filesystem": "^0.1.5-rc.2",
+    "@deepseek-ai/dsh-mcp-client": "^0.1.5-rc.2"
+  }
+}

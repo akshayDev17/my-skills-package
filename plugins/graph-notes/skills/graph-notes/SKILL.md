@@ -6,8 +6,7 @@ description: Use when the person asks to look at, create, add to, reorganise, re
 # graph-notes: reading and editing graphs well
 
 The `graph-notes` MCP server bundled with this plugin reads and edits the person's graphs in
-the graph-notes web app. Its tools appear in Claude Code as
-`mcp__plugin_graph-notes_graph-notes__<tool>`; this skill names them by `<tool>` alone.
+the graph-notes web app. Its tools appear as `mcp__graph-notes__<tool>`; this skill names them by `<tool>` alone.
 
 ## What a graph is
 

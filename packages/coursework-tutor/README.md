@@ -11,6 +11,45 @@ triages each doubt as a real gap, already answered, a misread or another module'
 real gaps in the module itself, grades every probe answer against an interview bar, and re-runs
 the course's checks. The two take turns, up to three rounds per module, strictly in course order.
 
+## Install
+
+This is an agent skill, not a library. `npm install coursework-tutor` on its own does nothing: no agent
+looks in `node_modules` for skills. Install it with your agent host's plugin command, which fetches
+this package for you.
+
+**Claude Code**
+
+```sh
+claude plugin marketplace add akshayDev17/my-skills-package
+claude plugin install coursework-tutor@akshaydev17-skills
+```
+
+If you added the marketplace before this skill was released, refresh it first:
+`claude plugin marketplace update akshaydev17-skills`.
+
+**Codex**
+
+```sh
+codex plugin marketplace add akshayDev17/my-skills-package
+codex plugin add coursework-tutor@akshaydev17-skills
+```
+
+**DeepSeek Harness**
+
+```sh
+dsh plugin --profile web add coursework-tutor
+```
+
+**Gemini / Antigravity**
+
+```sh
+agy plugin install https://github.com/akshayDev17/my-skills-package
+```
+
+Then start a new session and ask for it, for example: "Tutor this course with a closed-book student and a teacher."
+
+## What's inside
+
 Ships one skill: `skills/coursework-tutor/SKILL.md`. The protocol is host-neutral. The role
 prompts (`references/prompts.md`) and the JSON each role returns (`references/schemas.json`) are
 shared by every host, and the skill explains how to drive the loop with a subagent tool or a

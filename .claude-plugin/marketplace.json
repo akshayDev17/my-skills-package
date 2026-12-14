@@ -40,6 +40,16 @@
         "version": "^0.1.0"
       },
       "category": "Developer Tools"
+    },
+    {
+      "name": "coursework-tutor",
+      "description": "Stress-test and repair a module-based course with a student\u2013teacher loop: a closed-book student model raises every doubt module by module, and a strong teacher model fixes each gap in place and grades interview probes for depth.",
+      "source": {
+        "source": "npm",
+        "package": "coursework-tutor",
+        "version": "^0.1.0"
+      },
+      "category": "Productivity"
     }
   ]
 }

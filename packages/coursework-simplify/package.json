@@ -1,0 +1,40 @@
+{
+  "name": "coursework-simplify",
+  "version": "0.1.0",
+  "description": "Run a batched simplification pass over a module-based course: parallel agents rewrite each module in place with a thought chain, step-by-step derivations, running-example ties per concept, and interview questions inline at the concept that births them.",
+  "type": "module",
+  "license": "MIT",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "skills",
+    "plugin.json",
+    ".claude-plugin/plugin.json",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": ">=0.1.0-rc.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akshayDev17/my-skills-package.git",
+    "directory": "packages/coursework-simplify"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "coursework",
+    "curriculum",
+    "simplification",
+    "interview-prep",
+    "multi-agent"
+  ]
+}

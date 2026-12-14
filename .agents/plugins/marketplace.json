@@ -49,6 +49,20 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "coursework-simplify",
+      "description": "Run a batched simplification pass over a module-based course: parallel agents rewrite each module in place with a thought chain, step-by-step derivations, running-example ties per concept, and interview questions inline at the concept that births them.",
+      "source": {
+        "source": "npm",
+        "package": "coursework-simplify",
+        "version": "^0.1.0"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }

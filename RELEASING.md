@@ -16,17 +16,23 @@ For each package under `packages/`, on npmjs.com ([Trusted Publishing](https://d
 
 No long-lived token exists anywhere; the workflow exchanges a short-lived OIDC token.
 
-### First publish of `@akshaydev17/portfolio-app`
+### First publish of a new package
 
-npm lets a Trusted Publisher be registered only for a package that already exists, so this
-package's first version is published by hand, by the repo owner, from a clean checkout:
+npm lets a Trusted Publisher be registered only for a package that already exists, so a new
+package's first version is published by hand, by the repo owner, from a clean checkout of `main`:
 
 ```sh
-cd packages/portfolio-app && npm publish --access public
+npm login
+cd packages/<skill> && npm publish --access public
 ```
 
-Then register its Trusted Publisher (above, package `@akshaydev17/portfolio-app`). Until both
-are done, the release workflow cannot publish it.
+Then register its Trusted Publisher (above). npm marks a new configuration "not yet validated"
+until one publish goes through it, so dispatch a release of the package to validate it. Until the
+first publish and the registration are both done, the release workflow cannot publish the package:
+its publish step fails with a 404, and nothing is committed or tagged.
+
+The hand publish creates no git tag. The first release through the workflow tags its own version;
+to tag the hand-published version as well, dispatch once with `version` set to it.
 
 ## Releasing a package
 

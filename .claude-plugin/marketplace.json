@@ -3,11 +3,11 @@
   "owner": {
     "name": "akshayDev17"
   },
-  "description": "Skill plugins by akshayDev17 \u2014 one npm package per skill, plus Claude-only plugins delivered from this repo",
+  "description": "Skill plugins by akshayDev17 — one npm package per skill, plus Claude-only plugins delivered from this repo",
   "plugins": [
     {
       "name": "coursework-author",
-      "description": "Author a structured, module-based self-study course on any technical topic \u2014 syllabus blueprint, one README per module, a fixed module anatomy, and verification gates (memory-less logic review + literature survey).",
+      "description": "Author a structured, module-based self-study course on any technical topic — syllabus blueprint, one README per module, a fixed module anatomy, and verification gates (memory-less logic review + literature survey).",
       "source": {
         "source": "npm",
         "package": "coursework-author",
@@ -17,7 +17,7 @@
     },
     {
       "name": "portfolio-app",
-      "description": "Bootstrap a sub-app of a personal site on Cloudflare \u2014 its Access app for the path, its D1 database id and its GitHub production secrets \u2014 plus a token-free login check every deploy job can run first.",
+      "description": "Bootstrap a sub-app of a personal site on Cloudflare — its Access app for the path, its D1 database id and its GitHub production secrets — plus a token-free login check every deploy job can run first.",
       "source": {
         "source": "npm",
         "package": "@akshaydev17/portfolio-app",
@@ -43,11 +43,11 @@
     },
     {
       "name": "coursework-tutor",
-      "description": "Stress-test and repair a module-based course with a student\u2013teacher loop: a closed-book student model raises every doubt module by module, and a strong teacher model fixes each gap in place and grades interview probes for depth.",
+      "description": "Stress-test and repair a module-based course with a student–teacher loop: a closed-book student model raises every doubt module by module, and a strong teacher model fixes each gap in place and grades interview probes for depth.",
       "source": {
         "source": "npm",
         "package": "coursework-tutor",
-        "version": "^0.1.0"
+        "version": "^0.1.1"
       },
       "category": "Productivity"
     },

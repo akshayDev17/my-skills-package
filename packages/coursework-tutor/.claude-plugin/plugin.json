@@ -1,6 +1,6 @@
 {
   "name": "coursework-tutor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tutor a module-based course with a closed-book student model and an editing teacher model.",
   "author": { "name": "Akshay Prabhakant" },
   "license": "MIT",

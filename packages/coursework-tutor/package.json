@@ -1,6 +1,6 @@
 {
   "name": "coursework-tutor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Stress-test and repair a module-based course with a student–teacher loop: a closed-book student model raises every doubt module by module, and a strong teacher model fixes each gap in place and grades interview probes for depth.",
   "type": "module",
   "license": "MIT",

@@ -1,0 +1,15 @@
+{
+  "name": "coursework-tutor",
+  "version": "0.1.0",
+  "description": "Stress-test and repair a module-based course with a student–teacher loop: a closed-book student model raises every doubt module by module, and a strong teacher model fixes each gap in place and grades interview probes for depth.",
+  "type": "module",
+  "license": "MIT",
+  "main": "lib/index.js",
+  "exports": { ".": "./lib/index.js", "./package.json": "./package.json" },
+  "files": ["lib", "skills", "plugin.json", ".claude-plugin/plugin.json", "cordis.patch.yml", "README.md"],
+  "engines": { "dsh": ">=0.1.0-rc.6" },
+  "repository": { "type": "git", "url": "git+https://github.com/akshayDev17/my-skills-package.git",
+                  "directory": "packages/coursework-tutor" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "keywords": ["coursework", "curriculum", "tutoring", "learnability", "multi-agent"]
+}

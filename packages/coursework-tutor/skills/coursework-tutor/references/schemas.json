@@ -1,0 +1,73 @@
+{
+  "student_report": {
+    "type": "object",
+    "properties": {
+      "doubts": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "section": { "type": "string", "description": "heading of the section where you got stuck" },
+            "quote": { "type": "string", "description": "the exact sentence or formula you got stuck on (copied)" },
+            "kind": {
+              "type": "string",
+              "enum": ["skipped-step", "undefined-term", "unmotivated", "cannot-answer-probe", "contradiction", "example-link-unclear", "needs-outside-knowledge", "other"]
+            },
+            "doubt": { "type": "string", "description": "what you do not understand, asked the way a struggling student would" }
+          },
+          "required": ["section", "quote", "kind", "doubt"]
+        }
+      },
+      "probe_attempts": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "probe": { "type": "string", "description": "the probe question (first ~25 words)" },
+            "answer": { "type": "string", "description": "your closed-book answer, as you would give it in an interview" },
+            "supporting_quote": { "type": "string", "description": "the module sentence(s) your answer rests on, copied" },
+            "confident": { "type": "boolean" }
+          },
+          "required": ["probe", "answer", "supporting_quote", "confident"]
+        }
+      },
+      "one_line_takeaway": { "type": "string" }
+    },
+    "required": ["doubts", "probe_attempts", "one_line_takeaway"]
+  },
+  "teacher_result": {
+    "type": "object",
+    "properties": {
+      "resolutions": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "doubt_index": { "type": "integer" },
+            "verdict": { "type": "string", "enum": ["edited", "pointer", "misread", "out-of-scope"] },
+            "explanation_for_student": { "type": "string" },
+            "edit_summary": { "type": "string" }
+          },
+          "required": ["doubt_index", "verdict", "explanation_for_student", "edit_summary"]
+        }
+      },
+      "probe_grades": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "probe": { "type": "string" },
+            "grade": { "type": "string", "enum": ["interview-pass", "weak", "fail"] },
+            "cause": { "type": "string", "enum": ["text-gap", "student-error", "none"] },
+            "note": { "type": "string" }
+          },
+          "required": ["probe", "grade", "cause", "note"]
+        }
+      },
+      "edits_made": { "type": "boolean" },
+      "cross_module_notes": { "type": "array", "items": { "type": "string" } },
+      "checks": { "type": "string", "description": "result lines of the check commands, or \"n/a (no edits)\" / \"n/a (read-only)\"" }
+    },
+    "required": ["resolutions", "probe_grades", "edits_made", "cross_module_notes", "checks"]
+  }
+}

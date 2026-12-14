@@ -1,6 +1,6 @@
 {
   "name": "coursework-simplify",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Simplify a module-based course in batches: thought chains, step-by-step maths, running-example ties and inline interview questions.",
   "author": {
     "name": "Akshay Prabhakant"

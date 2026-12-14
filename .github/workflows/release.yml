@@ -19,7 +19,7 @@ on:
         required: true
         type: choice
         default: "coursework-author"
-        options: ["coursework-author", "@akshaydev17/portfolio-app", "coursework-tutor", "coursework-simplify"]
+        options: ["coursework-author", "@akshaydev17/portfolio-app", "coursework-tutor", "coursework-simplify", "design-decision-audit"]
       bump:
         description: "Semver increment (ignored if you set an explicit version)"
         required: true
